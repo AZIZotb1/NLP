@@ -1,7 +1,7 @@
 # Natural Language Processing Labs
 
 A collection of Jupyter notebooks covering core Natural Language Processing techniques, from text
-pre-processing and n-gram language models to word embeddings, neural networks, attention and transformers.
+pre-processing and n-gram language models to word embeddings, neural networks, attention, transformers and retrieval for RAG.
 
 ## Contents
 
@@ -19,6 +19,7 @@ pre-processing and n-gram language models to word embeddings, neural networks, a
 | [Lab10](Lab10) | Machine Translation | LSTM encoder–decoder for English → French translation, BLEU evaluation |
 | [Lab11](Lab11) | Attention | RNN with attention for question answering, attention-weight visualization |
 | [Lab12](Lab12) | Transformers | Tokenization, embeddings and self-attention in DistilBERT, sentiment prediction, exploring BERT layers and attention heads |
+| [Lab13](Lab13) | Information Retrieval for RAG | TF-IDF document vectors, cosine-similarity search, top-k retrieval, sparse vs. dense retrieval, filtering zero-score results |
 
 ## Requirements
 
